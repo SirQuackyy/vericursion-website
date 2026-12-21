@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#060e1c">
+<title>Vericursion — Independent assumption review</title>
+<meta name="description" content="Check the assumptions behind formally verified software. Find out which customer promises your evidence supports.">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<nav class="wrap" aria-label="Main">
+<a class="brand" href="#top"><img alt="" src="mark.svg">Vericursion</a>
+<a class="navlink" href="#workflow">Workflow</a>
+<a class="navlink" href="#report">How it works</a>
+<a class="navlink" href="#company">About</a>
+<a class="button outline" data-report href="#sample">Sample report <span aria-hidden="true">↗</span></a>
+</nav>
+</header>
+<main id="main">
+<div class="scene">
+<div class="wrap hero">
+<div class="pitch">
+<h1>Verified code.<br>Unverified<br>assumptions?</h1>
+<p>Give Vericursion your verified code and its proof. Get a report that flags questionable assumptions, explains the risk and shows what to fix.</p>
+<a class="button primary" href="#workflow" id="start"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M2 1 15 8 2 15Z"/></svg><span>Watch demo</span></a>
+<a href="#report" class="more">How it works</a>
+</div>
+<img class="visual" src="layers.svg" width="660" height="516" alt="A magnifying glass highlights an assumption in verified code.">
+</div>
+<section id="workflow" class="wrap player" aria-labelledby="demo-title" tabindex="-1">
+<div class="bar">
+  <h2 id="demo-title"><span aria-hidden="true">&gt;_</span> Review workflow</h2>
+  <span class="chapter" id="chapter">01 / 04</span>
+</div>
+<div class="stage">
+  <div class="story" aria-live="polite" aria-atomic="true">
+    <div id="narration">
+      <h3>Share your code and proof</h3>
+      <p>Include the promise you make to users. Here, “Done” should mean the entire update is permanent.</p>
+    </div>
+    <a class="report-link" href="#sample" data-report>Open sample report <span aria-hidden="true">↗</span></a>
+  </div>
+  <svg viewBox="0 0 560 300" aria-hidden="true" id="movie">
+    <defs>
+      <pattern id="paper" width="16" height="16" patternUnits="userSpaceOnUse">
+        <circle cx="8" cy="8" r="1" fill="#29405c"/>
+      </pattern>
+      <g id="document" stroke="#aaccff" stroke-width="2">
+        <path d="M-37-44H12L37-19V44H-37Z" fill="#102747"/>
+        <path d="M12-44V-19H37" fill="#215194"/>
+      </g>
+      <g id="warning">
+        <circle r="14" fill="#362a29" stroke="#ffbe90" stroke-width="1.5"/>
+        <path d="M0-7V1m0 6v.1" stroke="#ffbe90" stroke-width="3.5" stroke-linecap="round"/>
+      </g>
+      <g id="tick">
+        <circle r="14" fill="#163556" stroke="#92c6ff" stroke-width="1.5"/>
+        <path d="m-6 0 4 4 8-9" stroke="#a9d5ff" stroke-width="3" stroke-linecap="round" fill="none"/>
+      </g>
+      <clipPath id="view"><rect x="46" y="78" width="468" height="194"/></clipPath>
+      <clipPath id="line-one"><rect id="reveal-one" x="102" y="125" width="394" height="58"/></clipPath>
+      <clipPath id="line-two"><rect id="reveal-two" x="102" y="190" width="394" height="58"/></clipPath>
+    </defs>
+    <rect width="560" height="300" fill="url(#paper)"/>
+    <g id="handoff">
+      <g fill="none" stroke="#7294bf" stroke-width="2" stroke-dasharray="5 6">
+        <path d="M134 64H194Q224 64 232 94T270 128H320"/>
+        <path d="M134 201H194Q224 201 232 171T270 137H320"/>
+      </g>
+      <g id="file-names" text-anchor="middle">
+        <text x="84" y="139">Code</text>
+        <text x="84" y="276">Proof</text>
+        <text x="390" y="248">Vericursion</text>
+      </g>
+      <g id="code-doc" transform="translate(84 64)">
+        <use href="#document"/>
+        <path d="M-11-6-24 6l13 12M11-6 24 6 11 18M4-10-4 22" fill="none" stroke="#bddaff" stroke-width="3"/>
+      </g>
+      <g id="proof-doc" transform="translate(84 201)">
+        <use href="#document"/>
+        <path d="M-22-15H-3M-22 0H21M-22 15H7" stroke="#91bdf7" stroke-width="4"/>
+        <use href="#tick" x="27" y="33"/>
+      </g>
+    </g>
+    <g id="page" opacity="0">
+      <rect x="58" y="32" width="456" height="254" rx="10" fill="#14294a" stroke="#405f88"/>
+      <rect x="46" y="18" width="468" height="256" rx="10" fill="#0d1c34" stroke="#658cbd" stroke-width="2"/>
+      <path d="M46 78H514" stroke="#344c6c"/>
+      <text id="paper-title" x="110" y="56" text-anchor="start" fill="#ecf3ff">Proof review</text>
+      <g id="sealed" transform="translate(479 48)">
+        <circle r="14" fill="#184034"/>
+        <path d="m-7 0 5 5 9-10" stroke="#95edd1" stroke-width="3" fill="none"/>
+      </g>
+      <g clip-path="url(#view)" text-anchor="start">
+        <g id="assumptions">
+          <text x="72" y="119" class="paper-label">Assumptions to check</text>
+          <rect id="mark-one" x="102" y="139" height="40" width="296" rx="4" fill="#3c2b23"/>
+          <rect id="mark-two" x="102" y="198" height="40" width="330" rx="4" fill="#3c2b23"/>
+          <g id="assumption-one">
+            <use href="#warning" x="80" y="159"/>
+            <text x="114" y="166" fill="#ffd1a6">One attempt is enough</text>
+          </g>
+          <g id="assumption-two">
+            <use href="#warning" x="80" y="218"/>
+            <text x="114" y="225" fill="#ffd1a6">Accepted means permanent</text>
+          </g>
+          <g stroke="#526f94" stroke-width="9" stroke-linecap="round">
+            <path id="source-one" d="M78 159H138M160 159H265M288 159H356M378 159H404"/>
+            <path id="source-two" d="M78 218H169M192 218H225M246 218H300M323 218H451"/>
+          </g>
+          <g id="scanner">
+            <path d="M53 0H507" stroke="#91c4ff" stroke-width="3"/>
+            <circle cx="54" r="5"/><circle cx="506" r="5"/>
+          </g>
+        </g>
+        <g id="risk" opacity="0">
+          <text x="72" y="119" class="paper-label">Finding</text>
+          <g id="answer">
+            <use href="#warning" x="84" y="165"/>
+            <text x="114" y="172" fill="#ffd1a6">Success reported too soon</text>
+            <text x="72" y="226">The last part could be lost.</text>
+          </g>
+        </g>
+        <g id="actions" opacity="0">
+          <text x="72" y="119" class="paper-label">Recommended changes</text>
+          <use href="#tick" id="action-one" x="80" y="159"/>
+          <text clip-path="url(#line-one)" x="114" y="166">Track retried work.</text>
+          <use href="#tick" id="action-two" x="80" y="218"/>
+          <text clip-path="url(#line-two)" x="114" y="225">Confirm before “Done”.</text>
+        </g>
+      </g>
+    </g>
+    <g id="core" transform="translate(390 132)">
+      <rect x="-74" y="-74" width="148" height="148" rx="26" fill="#102747" stroke="#6b9fe2" stroke-width="2"/>
+      <path d="M-46-34h20L0 16 26-34h20L5 42H-5ZM-16-34h32L0-4Z" fill="#99caff"/>
+      <rect id="progress-ring" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" x="-74" y="-74" width="148" height="148" rx="26" fill="none" stroke="#afd6ff" stroke-width="5"/>
+    </g>
+  </svg>
+</div>
+<div class="controls" hidden>
+  <button type="button" id="play" aria-label="Play workflow">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path class="triangle" d="M6 3.5 21 12 6 20.5Z"/>
+      <path class="pause" d="M5 4h5v16H5zm9 0h5v16h-5z"/>
+      <path class="replay" fill="none" stroke="currentColor" stroke-width="2" d="M4 4v6h6m-6 0a8 8 0 1 1 1 7"/>
+    </svg>
+  </button>
+  <button type="button" id="prev" aria-label="Previous step" title="Previous step"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14m12-14L8 12l10 7Z"/></svg></button>
+  <button type="button" id="next" aria-label="Next step" title="Next step"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5v14M6 5l10 7-10 7Z"/></svg></button>
+  <div class="scrub"><div class="rail"><div id="progress"></div></div>
+    <input type="range" aria-label="Position in walkthrough" id="seek" min="0" max="22" step="0.1" value="0">
+  </div>
+  <span id="time">0:00 / 0:22</span>
+</div>
+</section>
+</div>
+<section id="report" class="wrap split">
+<div><span class="label">How it works</span><h2>From proof to release</h2></div>
+<div class="questions">
+<details open><summary>What do we bring?</summary><p>Your verified code, its proof and one promise your customers depend on.</p></details>
+<details><summary>What do we get back?</summary><p>A report that connects your promise to the evidence behind it, flags assumptions worth challenging and explains what could happen if they fail.</p></details>
+<details><summary>How do we use the findings?</summary><p>Give engineering a specific condition to test. Give product and leadership a clear reason to keep, change or qualify a customer commitment.</p></details>
+</div>
+</section>
+<section id="company"><div class="wrap split">
+<div><span class="label">Company</span><h2>Why Vericursion?</h2></div>
+<div><p>A proof can be right about the software and wrong about the world it runs in.</p><p>We’re building Vericursion to show teams where that gap is, how it could affect users and what to check before they ship.</p></div>
+</div></section>
+<dialog id="sample" aria-labelledby="sample-title">
+  <div class="bar">
+    <h2 id="sample-title">Sample report</h2>
+    <form method="dialog"><button aria-label="Close sample report" autofocus><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path stroke="currentColor" stroke-width="2" d="M6 6l12 12M6 18 18 6"/></svg></button></form>
+  </div>
+  <div class="summary">
+    <span class="label">Update completion</span>
+    <h3>“Done” can appear too soon</h3>
+    <p>The code passes its proof under the original conditions. If an update takes more than one attempt and the system needs a final confirmation, the last part could be lost.</p>
+    <h4>Assumptions to check</h4>
+    <dl>
+      <dt>One attempt is enough</dt>
+      <dd>The system can accept only part of an update. The code retries the rest but leaves it out of the final check.</dd>
+      <dt>Accepted work is permanent</dt>
+      <dd>The system can accept the retry before the change is permanent. The app can still tell the user it’s done.</dd>
+    </dl>
+    <h4>What to fix</h4>
+    <p>Count the retried work as pending. Wait for confirmation that the whole update is permanent before showing “Done”.</p>
+    <h4>How to confirm the fix</h4>
+    <p>Force a partial update and a retry. Restart the system immediately after success and check that the entire update survived.</p>
+  </div>
+</dialog>
+</main>
+<footer><div class="wrap"><a class="brand" href="#top"><img alt="" src="mark.svg">Vericursion</a><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>
