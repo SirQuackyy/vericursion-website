@@ -7,7 +7,7 @@
 <title>Vericursion — Independent assumption review</title>
 <meta name="description" content="Check the assumptions behind formally verified software. Find out which customer promises your evidence supports.">
 <link rel="icon" href="mark.svg">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 <script defer src="site.js"></script>
 </head>
 <body id="top">
@@ -15,7 +15,8 @@
 <header>
 <nav class="wrap" aria-label="Main">
 <a class="brand" href="#top"><img alt="" src="mark.svg">Vericursion</a>
-<a class="navlink" href="#workflow">Workflow</a>
+<a class="navlink" href="#benchmarks">Benchmarks</a>
+<a class="navlink" href="#workflow">Demo</a>
 <a class="navlink" href="#report">How it works</a>
 <a class="navlink" href="#company">About</a>
 <a class="button outline" data-report href="#sample">Sample report <span aria-hidden="true">↗</span></a>
@@ -26,12 +27,64 @@
 <div class="wrap hero">
 <div class="pitch">
 <h1>Verified code.<br>Unverified<br>assumptions?</h1>
-<p>Give Vericursion your verified code and its proof. Get a report that flags questionable assumptions, explains the risk and shows what to fix.</p>
+<p>Vericursion flags assumptions in your proof that could fail in production. See where they break, what can go wrong and how to fix it.</p>
 <a class="button primary" href="#workflow" id="start"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M2 1 15 8 2 15Z"/></svg><span>Watch demo</span></a>
-<a href="#report" class="more">How it works</a>
+<a href="#benchmarks" class="more">See benchmarks <span aria-hidden="true">↓</span></a>
 </div>
 <img class="visual" src="layers.svg" width="660" height="516" alt="A magnifying glass highlights an assumption in verified code.">
 </div>
+<section class="wrap benchmarks" id="benchmarks" aria-labelledby="results-title">
+  <h2 class="label" id="results-title">Benchmarks</h2>
+  <div class="results">
+    <figure aria-labelledby="detection-caption">
+      <figcaption id="detection-caption">
+        <h3><strong>28</strong><span class="denominator">/29</span> cases flagged</h3>
+        <p>With Vericursion reports, Astra caught assumption gaps in nine more cases. All four models improved.</p>
+      </figcaption>
+      <div class="legend" aria-hidden="true"><span>Source only</span><span>Added with Vericursion</span></div>
+      <ul class="models" aria-label="Assumption gaps detected across 29 selected cases">
+        <li>
+          <span>GPT-6.3 Astra</span>
+          <span class="strip" style="--alone:19;--total:28" aria-hidden="true"></span>
+          <span class="scores"><span class="sr">Source only </span>19 <span aria-hidden="true">→</span> <span class="sr">With Vericursion </span><b>28</b></span>
+        </li>
+        <li>
+          <span>GPT-6.2 Sol</span>
+          <span class="strip" style="--alone:16;--total:28" aria-hidden="true"></span>
+          <span class="scores"><span class="sr">Source only </span>16 <span aria-hidden="true">→</span> <span class="sr">With Vericursion </span><b>28</b></span>
+        </li>
+        <li>
+          <span>GPT-6 Luna</span>
+          <span class="strip" style="--alone:0;--total:15" aria-hidden="true"></span>
+          <span class="scores"><span class="sr">Source only </span>0 <span aria-hidden="true">→</span> <span class="sr">With Vericursion </span><b>15</b></span>
+        </li>
+        <li>
+          <span>GPT-5.6 Luna</span>
+          <span class="strip" style="--alone:0;--total:15" aria-hidden="true"></span>
+          <span class="scores"><span class="sr">Source only </span>0 <span aria-hidden="true">→</span> <span class="sr">With Vericursion </span><b>15</b></span>
+        </li>
+      </ul>
+    </figure>
+    <figure aria-labelledby="token-caption">
+      <figcaption id="token-caption">
+        <h3><strong>54%</strong> fewer tokens</h3>
+        <p>The median first search result shrank from 230 tokens to 105.</p>
+      </figcaption>
+      <ul class="tokens" aria-label="Median tokens per first search result">
+        <li>Original MiniLM <b>230</b><span class="track" aria-hidden="true"></span></li>
+        <li>Vericursion <b>105</b><span class="track" aria-hidden="true"></span></li>
+      </ul>
+    </figure>
+  </div>
+  <details class="method">
+    <summary>How we measured</summary>
+    <div>
+      <p><b>Assumption review.</b> In 56 fresh sessions, reviewers saw batches of selected projects and a neutral release question. Each model saw the same files alone and with a Vericursion report. Credit required explaining both the failure and its consequence. The 29 affected inputs cover 28 distinct assumptions. This measures how models use supplied evidence.</p>
+      <p><b>Controls.</b> On 18 passing inputs, Astra and Sol raised zero target alarms in both conditions. GPT-6 Luna went from three to one, and GPT-5.6 Luna from two to zero. We excluded two follow-up reports from the chart. One omitted GPT-5.6 Luna answer counted as a miss.</p>
+      <p><b>Search output.</b> Both searches used MiniLM. Across 52 queries, the original search returned results for 44 and Vericursion’s compact search for 45. We counted tokens in each nonempty first result using o200k_base. The 54% reduction applies only to that output. It excludes prompts, reasoning, generated reviews and billing.</p>
+    </div>
+  </details>
+</section>
 <section id="workflow" class="wrap player" aria-labelledby="demo-title" tabindex="-1">
 <div class="bar">
   <h2 id="demo-title"><span aria-hidden="true">&gt;_</span> Review workflow</h2>
