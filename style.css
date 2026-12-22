@@ -243,7 +243,7 @@ dialog[open],.visual{animation:enter .4s var(--ease)}
   .legend{font-size:13px;gap:6px 14px}
   .legend span{gap:6px}
   .results strong{font-size:clamp(40px,12vw,48px)}
-  .results h3{font-size:clamp(19px,5.5vw,24px)}
+  .results h3{font-size:clamp(16px,5vw,24px)}
 }
 @media(max-width:390px){
   .more{font-size:13px}
